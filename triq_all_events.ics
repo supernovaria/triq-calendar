@@ -67,6 +67,14 @@ SUMMARY:weder*noch-Gruppe
 UID:f3219de2b5a5ff3e064c5ce103fdb506@triq-calendar.github.io
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Collective book reading @ TrIQ - more info:\nhttps://www.transinterqueer.org/angebote/gruppen/tin-read/\n\nSource: https://www.transinterqueer.org/en/offers-and-projects/events-2/\n\nInstagram (for last-minute changes): https://www.instagram.com/transinterqueer/
+DURATION:PT2H
+LOCATION:TransInterQueer e.V.\, Berlin
+DTSTART:20270106T180000Z
+SUMMARY:TIN Read
+UID:939f3b6d8b7e9a73fe9c26db9cec3063@triq-calendar.github.io
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Die TrIQ-Bibliothek lädt zum Stöbern\, Lesen und Ausleihen ein.\nMehr Infos hier:\nhttps://www.transinterqueer.org/angebote/triq-bibliothek/\n\nSource: https://www.transinterqueer.org/en/offers-and-projects/events-2/\n\nInstagram (for last-minute changes): https://www.instagram.com/transinterqueer/
 DURATION:PT2H
 LOCATION:TransInterQueer e.V.\, Berlin
@@ -81,14 +89,6 @@ LOCATION:TransInterQueer e.V.\, Berlin
 DTSTART:20261209T180000Z
 SUMMARY:TrIQ-Bibliothek hat geöffnet
 UID:98cd9d08ee8a93df283cf3d571d90017@triq-calendar.github.io
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Source: https://www.transinterqueer.org/en/offers-and-projects/events-2/\n\nInstagram (for last-minute changes): https://www.instagram.com/transinterqueer/
-DURATION:PT2H
-LOCATION:TransInterQueer e.V.\, Berlin
-DTSTART:20261206T120000Z
-SUMMARY:fällt aus: Kleidertauschparty
-UID:59a55d0cb6b2a2d49e12d4de06af2618@triq-calendar.github.io
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Source: https://www.transinterqueer.org/en/offers-and-projects/events-2/\n\nInstagram (for last-minute changes): https://www.instagram.com/transinterqueer/
@@ -137,5 +137,13 @@ LOCATION:TransInterQueer e.V.\, Berlin
 DTSTART:20261221T170000Z
 SUMMARY:Klönschnack in der Küche
 UID:34a6a4ec6421dae1ad0ddaa1e40e29db@triq-calendar.github.io
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Die TrIQ-Bibliothek lädt zum Stöbern\, Lesen und Ausleihen ein.\nMehr Infos hier:\nhttps://www.transinterqueer.org/angebote/triq-bibliothek/\n\nSource: https://www.transinterqueer.org/en/offers-and-projects/events-2/\n\nInstagram (for last-minute changes): https://www.instagram.com/transinterqueer/
+DURATION:PT2H
+LOCATION:TransInterQueer e.V.\, Berlin
+DTSTART:20270106T180000Z
+SUMMARY:TrIQ-Bibliothek hat geöffnet
+UID:f7594d0fb15c276af801d89044de7ff3@triq-calendar.github.io
 END:VEVENT
 END:VCALENDAR
