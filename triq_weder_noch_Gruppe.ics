@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+X-WR-CALNAME:TrIQ: weder*noch-Gruppe
+VERSION:2.0
+PRODID:ics.py - http://git.io/lLljaA
+BEGIN:VEVENT
+DESCRIPTION:Mehr Info hier:\nhttps://www.transinterqueer.org/angebote/gruppen/weder-noch/\n\nSource: https://www.transinterqueer.org/en/offers-and-projects/events-2/\n\nInstagram (for last-minute changes): https://www.instagram.com/transinterqueer/
+DURATION:PT2H
+LOCATION:TransInterQueer e.V.\, Berlin
+DTSTART:20270113T180000Z
+SUMMARY:weder*noch-Gruppe
+UID:8545ada67e0bdc75ec4557eeb3fefaa8@triq-calendar.github.io
+END:VEVENT
+END:VCALENDAR
