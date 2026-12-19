@@ -10,4 +10,12 @@ DTSTART:20261221T170000Z
 SUMMARY:TrIQ-Bibliothek hat geöffnet
 UID:99406f48e408a1494ba16bd080b2bb16@triq-calendar.github.io
 END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Die TrIQ-Bibliothek lädt zum Stöbern\, Lesen und Ausleihen ein.\nMehr Infos hier:\nhttps://www.transinterqueer.org/angebote/triq-bibliothek/\n\nSource: https://www.transinterqueer.org/en/offers-and-projects/events-2/\n\nInstagram (for last-minute changes): https://www.instagram.com/transinterqueer/
+DURATION:PT2H
+LOCATION:TransInterQueer e.V.\, Berlin
+DTSTART:20270118T170000Z
+SUMMARY:TrIQ-Bibliothek hat geöffnet
+UID:ea398dfe4c32c4ccd01888d0dd839255@triq-calendar.github.io
+END:VEVENT
 END:VCALENDAR
